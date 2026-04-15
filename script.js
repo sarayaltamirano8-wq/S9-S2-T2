@@ -5,17 +5,12 @@ function agregarTarea() {
         let li = document.createElement("li");
         li.textContent = texto;
 
+        // eliminar al hacer click
+        li.onclick = function() {
+            this.remove();
+        };
+
         document.getElementById("lista").appendChild(li);
-
         document.getElementById("tarea").value = "";
-    }
-}
-
-function eliminarTarea() {
-    let lista = document.getElementById("lista");
-
-    // elimina la última tarea
-    if (lista.lastChild) {
-        lista.removeChild(lista.lastChild);
     }
 }
