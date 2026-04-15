@@ -1,5 +1,4 @@
 function agregarTarea() {
-
     let texto = document.getElementById("tarea").value;
 
     if (texto !== "") {
@@ -9,5 +8,14 @@ function agregarTarea() {
         document.getElementById("lista").appendChild(li);
 
         document.getElementById("tarea").value = "";
+    }
+}
+
+function eliminarTarea() {
+    let lista = document.getElementById("lista");
+
+    // elimina la última tarea
+    if (lista.lastChild) {
+        lista.removeChild(lista.lastChild);
     }
 }
